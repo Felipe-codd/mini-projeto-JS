@@ -1,0 +1,140 @@
+@charset "UTF-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    border: none;
+    outline: none;
+    text-decoration: none;
+    list-style: none;
+}
+
+header{
+    background-color: rgb(98, 120, 161);
+    padding: 16px 120px;
+}
+
+header input{
+    width: 100%;
+    height: 70px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-size: 18px;
+}
+
+#tarefas{
+    padding: 60px 120px;
+}
+
+#tarefas h2{
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    font-size: 38px;
+}
+
+#tarefas h2 button{
+    height: 46px;
+    padding: 0 26px;
+    background-color: rgb(98, 120, 161);
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: bold;
+    transition: 0.25s;
+    text-transform: uppercase;
+    letter-spacing: 0.75px;
+}
+
+#tarefas h2 button:hover{
+    background-color: rgb(59, 81, 122);
+    cursor: pointer;
+}
+
+#tarefas h6{
+    margin-top: 40px;
+    font-size: 18px;
+    color: gray;
+    text-align: center;
+}
+
+#overlay{
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #00000080;
+    z-index: 1;
+}
+
+.modal{
+    width: 400px;
+    background-color: white;
+    padding: 16px;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    border-radius: 10px;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+}
+
+.modal form h3{
+    font-size: 28px;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #999;
+    text-shadow: 2px 2px 2px #0000003b;
+
+}
+
+.modal form label{
+    display: block;
+    margin-bottom: 8px;
+    font-size: 18px;
+    text-transform: uppercase;
+    letter-spacing: 0.75px;
+    margin-bottom: 8px;
+
+}
+
+.modal form input, .modal form textarea{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    border: #999 1px solid;
+    font-size: 16px;
+    transition-duration: 200ms;
+}
+
+.modal form input:focus, .modal form textarea:focus{
+    border: rgb(98, 120, 161) 2px solid;
+}
+
+.modal form textarea{
+    padding: 12px;
+    width: 100%;
+    height: 150px;
+}
+.modal form button{
+    width: 100%;
+    height: 46px;
+    padding: 0 26px;
+    background-color: rgb(98, 120, 161);
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: bold;
+    transition: 0.25s;
+    text-transform: uppercase;
+    letter-spacing: 0.75px;  
+}
+
+.modal form button:hover{
+    background-color: rgb(59, 81, 122);
+    cursor: pointer;
+}
